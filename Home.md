@@ -1,4 +1,4 @@
-Welcome to the sabredav-project wiki!
+
 **Sabre/dav** 
 est un framework populaire pour PHP qui permet de créer des serveurs WebDAV, CalDAV et CardDAV. Voici une explication détaillée de ce que cela signifie et comment Sabre/dav peut être utilisé pour ces différentes fonctionnalités :
 
